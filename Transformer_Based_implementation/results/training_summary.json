@@ -1,0 +1,38 @@
+{
+  "latest": {
+    "step": 3505146,
+    "training_hours": 50.659835792728536,
+    "validation_total": 31.153215140104294,
+    "content": 1.6912903971970081,
+    "style": 1.4635745026171207,
+    "identity_pixel": 0.00434103756742843,
+    "identity_feature": 4.374564416706562,
+    "pairs": 32,
+    "elapsed_source": "measured_monotonic",
+    "session_id": "20261123T130446.681349Z",
+    "total_reduction_percent_from_first": 80.26379651780056,
+    "rolling_10_total": 31.111261588335037
+  },
+  "best": {
+    "step": 3309000,
+    "training_hours": 47.773999284101606,
+    "validation_total": 30.446766018867493,
+    "content": 1.692430503666401,
+    "style": 1.3897185558453202,
+    "identity_pixel": 0.004140158664085902,
+    "identity_feature": 4.412755345925689,
+    "pairs": 32,
+    "elapsed_source": "measured_monotonic",
+    "session_id": "20261123T130446.681349Z",
+    "total_reduction_percent_from_first": 80.71134658747545,
+    "rolling_10_total": 31.044458052515985
+  },
+  "time_definition": "Active training-loop wall time across runs, including validation and periodic checkpoint overhead; excludes offline pauses and startup. Original run reconstructed from console with seconds resolution; later runs measured with a monotonic clock.",
+  "evaluation_limit": "32 fixed held-out pairs; validation loss and its improvement do not establish visual quality or generalization on an independent test set.",
+  "recent_trend": {
+    "previous_10_mean": 31.304995700716972,
+    "latest_10_mean": 31.111261588335037,
+    "reduction_percent": 0.6188600510732502,
+    "loss_reduction_per_hour_between_window_centres": 1.3584105286562864
+  }
+}
